@@ -1,0 +1,7 @@
+Las APIs ayudan a las comunidades a organiar la información porque establecen un formato único para enviar y recivir datos. 
+Con una ruta como POST/reporte, todos los vecinos pueden mandar alertas o reportes de la misma forma, sin que se pierda nada.
+Esto evita el caos de whatsApp o notas sueltas. 
+La APIs recibe datos, los ordena y pueden guardarlos en una base de datos. 
+Así los administradores ven todos los reportes en un mismo lugar. 
+Tambien permite filtar por tipo: baches, agua, seguridad.
+De esta forma la comunidad responde más rapido y de manera organizada. 

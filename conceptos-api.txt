@@ -1,0 +1,15 @@
+Esta es una ruta POST en express.js que:
+1: Escucha la URL/reporte
+2:Recibe datos del cleiente en el req.body.mensaje 
+3: responde con un JSON confirmado: 
+{"estado" "reporte recibido", "mensaje":} 
+O sea, es un endpoint para recivbir informacio. como dice la nota, no se prueba pegando una url en el navegador
+porque POST necesita enviar un body. se prueba con postman, thunder client desde JS.
+ 
+ Para qué serviria en una aplicación comunitaria: 
+ Esta ruta es perfecta para que los vecinos/usuarios envian reportes a la comunidad. Ejemplos:
+ 1: Resportar problemas: baches en la calle, alumbrado dañado, basura acumulada. El usuario manda {"Mensaje": "Lampara dañada en calle 5ta"} 
+ 2: Buón de sugerencias; Ideas para mejorar el barrio/parque
+ 3: Alertas vecinales: "Se cortó el agua en el sector norte"
+ 4: Denuncias anónimas: algo que afecta a la comunidad 
+ El servidor solo devuelve lo que recibió por ahora, pero despues podrías guardar esos reportes en base de datos, y enviarlos a un administrador, etc. 

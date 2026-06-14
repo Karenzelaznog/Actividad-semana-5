@@ -1,0 +1,4 @@
+/: Servidor activo
+/saludo: hola comunidad
+/mensaje/nombre: hola caren
+crea un servidor express con tres rutas, una fija (/), una de saludo, (/saludo) y una dinamica (/mensaje/:nombre) que cambia segun el nombre que escribas en la URL
